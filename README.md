@@ -2,7 +2,7 @@
 
 A stunning Next.js portfolio template with Matrix-style animations, scroll-triggered effects, and a cyberpunk terminal aesthetic. Perfect for developers, designers, and tech professionals who want to stand out.
 
-![Terminal Portfolio Demo](https://raw.githubusercontent.com/TerminalBlank/terminal-portfolio-template/main/demo.gif)
+![Terminal Portfolio Demo](https://raw.githubusercontent.com/Terminal-Blank/terminal-portfolio-template/main/demo.gif)
 
 ## ✨ Features
 
@@ -27,7 +27,7 @@ A stunning Next.js portfolio template with Matrix-style animations, scroll-trigg
 
 ## 📸 Preview
 
-[Live Demo](https://terminal-portfolio-template.vercel.app) | [Screenshots](https://github.com/TerminalBlank/terminal-portfolio-template/tree/main/screenshots)
+[Live Demo](https://terminalblank.com) | [Screenshots](https://github.com/Terminal-Blank/terminal-portfolio-template/tree/main/screenshots)
 
 ## 🚀 Quick Start
 
@@ -40,7 +40,7 @@ A stunning Next.js portfolio template with Matrix-style animations, scroll-trigg
 
 ```bash
 # Clone the template
-git clone https://github.com/TerminalBlank/terminal-portfolio-template.git my-portfolio
+git clone https://github.com/Terminal-Blank/terminal-portfolio-template.git my-portfolio
 
 # Navigate to directory
 cd my-portfolio
@@ -191,7 +191,7 @@ terminal-portfolio-template/
 
 ### Deploy to Vercel (Recommended)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/TerminalBlank/terminal-portfolio-template)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Terminal-Blank/terminal-portfolio-template)
 
 Or manually:
 
@@ -284,16 +284,16 @@ MIT © [Terminal Blank](https://terminalblank.com)
 ## 💬 Support
 
 - 📧 Email: hello@terminalblank.com
-- 🐛 Issues: [GitHub Issues](https://github.com/TerminalBlank/terminal-portfolio-template/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/TerminalBlank/terminal-portfolio-template/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/Terminal-Blank/terminal-portfolio-template/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/Terminal-Blank/terminal-portfolio-template/discussions)
 
 ## 🌟 Showcase
 
-Built something cool with this template? [Let us know!](https://github.com/TerminalBlank/terminal-portfolio-template/discussions)
+Built something cool with this template? [Let us know!](https://github.com/Terminal-Blank/terminal-portfolio-template/discussions)
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=TerminalBlank/terminal-portfolio-template&type=Date)](https://star-history.com/#TerminalBlank/terminal-portfolio-template&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Terminal-Blank/terminal-portfolio-template&type=Date)](https://star-history.com/#Terminal-Blank/terminal-portfolio-template&Date)
 
 ---
 
